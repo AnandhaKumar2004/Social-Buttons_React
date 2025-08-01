@@ -1,0 +1,27 @@
+#root {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/social-buttons-bg.png');
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.header {
+  color: #ffffff;
+  font-weight: bold;
+}
+.btn-container {
+  margin: 40px;
+}
+.like {
+  background-color: #eab308;
+  margin: 10px;
+}
+.comment {
+  background-color: #ffffff;
+  margin: 10px;
+}
+.save {
+  background-color: #1d4ed8;
+  margin: 10px;
+}
